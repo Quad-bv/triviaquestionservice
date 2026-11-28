@@ -35,7 +35,6 @@ public class AnswerVerificationService implements IAnswerVerificationService{
     @Override
     public boolean checkAnswer(String question, String answer, String verificationToken)
     {
-
         // MessageDigest.isEqual() avoids a regular string comparison and is appropriate for comparing verification tokens.
         return MessageDigest.isEqual(
                 verificationToken.getBytes(StandardCharsets.US_ASCII),
